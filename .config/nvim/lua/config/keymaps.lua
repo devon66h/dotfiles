@@ -15,16 +15,5 @@ vim.keymap.set("n", "<leader>fs", ":Telescope live_grep<CR>", { desc = "Live gre
 vim.keymap.set("n", "<leader>fw", ":Telescope grep_string<CR>", { desc = "Search word under cursor" })
 vim.keymap.set("n", "<leader>e", ":Ex<CR>", { desc = "Open file explorer" })
 
--- LSP
-vim.keymap.set('n', 'gd', vim.lsp.buf.definition, { desc = "Go to definition" })
-vim.keymap.set('n', 'gi', vim.lsp.buf.implementation, { desc = "Go to implementation" })
-vim.keymap.set('n', 'gr', vim.lsp.buf.references, { desc = "Show references" })
-vim.keymap.set('n', 'gt', vim.lsp.buf.type_definition, { desc = "Go to type definition" })
-vim.keymap.set('n', 'K', vim.lsp.buf.hover, { desc = "Show hover info" })
-vim.keymap.set('n', '<leader>rn', vim.lsp.buf.rename, { desc = "Rename symbol" })
-vim.keymap.set('n', '<leader>ca', vim.lsp.buf.code_action, { desc = "Code actions" })
-
--- Formatting
-vim.keymap.set('n', '<leader>f', function()
-    require("conform").format({ async = true, lsp_fallback = true })
-end, { desc = "Format buffer" })
+-- LSP (rest are Neovim defaults: :help lsp-defaults)
+vim.keymap.set("n", "gd", vim.lsp.buf.definition, { desc = "Go to definition" })
