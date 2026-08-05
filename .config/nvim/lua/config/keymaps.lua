@@ -9,11 +9,9 @@ vim.keymap.set("n", "<C-j>", "<C-w>j", { desc = "Move to bottom window" })
 vim.keymap.set("n", "<C-k>", "<C-w>k", { desc = "Move to top window" })
 vim.keymap.set("n", "<C-l>", "<C-w>l", { desc = "Move to right window" })
 
--- File management
+-- Search (scoped to cwd)
 vim.keymap.set("n", "<leader>ff", ":Telescope find_files hidden=true<CR>", { desc = "Find files in project" })
-vim.keymap.set("n", "<leader>fs", ":Telescope live_grep<CR>", { desc = "Live grep in project" })
-vim.keymap.set("n", "<leader>fw", ":Telescope grep_string<CR>", { desc = "Search word under cursor" })
-vim.keymap.set("n", "<leader>e", ":Ex<CR>", { desc = "Open file explorer" })
+vim.keymap.set("n", "<leader>fg", ":Telescope live_grep<CR>", { desc = "Live grep in project" })
 
 -- LSP (rest are Neovim defaults: :help lsp-defaults)
 vim.keymap.set("n", "gd", vim.lsp.buf.definition, { desc = "Go to definition" })
