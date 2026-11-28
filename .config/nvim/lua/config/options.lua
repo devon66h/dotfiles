@@ -33,3 +33,6 @@ opt.iskeyword:append("-")
 
 -- Enable 24-bit color
 vim.opt.termguicolors = true
+
+-- Netrw: hide the banner at the top of directory listings
+vim.g.netrw_banner = 0
