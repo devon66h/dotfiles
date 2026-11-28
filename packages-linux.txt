@@ -4,5 +4,4 @@ zsh
 neovim
 ripgrep
 fd            
-node          
 tmux
