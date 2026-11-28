@@ -6,6 +6,13 @@ return {
         "hrsh7th/cmp-nvim-lsp",
     },
     config = function()
+        vim.diagnostic.config({
+            virtual_text = true,
+            severity_sort = true,
+            float = { border = "rounded", source = true },
+            jump = { float = true },
+        })
+
         vim.lsp.config("*", {
             capabilities = require("cmp_nvim_lsp").default_capabilities(),
         })
